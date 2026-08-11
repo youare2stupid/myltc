@@ -1,0 +1,37 @@
+{
+  "name": "myltc",
+  "version": "1.0.0",
+  "description": "Non-custodial litecoin wallet as a static page",
+  "type": "module",
+  "license": "BSD-3-Clause",
+  "homepage": "https://github.com/youare2stupid/myltc",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/youare2stupid/myltc.git"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@bitcoinerlab/secp256k1": "^1.2.0",
+    "@fontsource/great-vibes": "^5.2.8",
+    "@fontsource/ibm-plex-mono": "^5.2.5",
+    "@fontsource/manrope": "^5.2.5",
+    "bip32": "^5.0.0",
+    "bip39": "^3.1.0",
+    "bitcoinjs-lib": "^7.0.0",
+    "buffer": "^6.0.3",
+    "jsqr": "^1.4.0",
+    "preact": "^10.27.0",
+    "qrcode": "^1.5.4"
+  },
+  "devDependencies": {
+    "@preact/preset-vite": "^2.10.5",
+    "vite": "^8.0.16"
+  }
+}
